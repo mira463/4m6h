@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 1487px;
+    height: 1006px;
+    background-image: url(phone.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.forma-zayavki {
+    display: block;
+    justify-content: center;
+    width: 80%;
+    height: 40%;
+    background-color: #fff;
+}
+
+.box-zayavka .input2 {
+    width: 749.72802734375px;
+    height: 81.65354919433594px;
+    opacity: 1;
+    border-width: 1px;
+    border-radius: 9px;
+}
+
+.box-zayavka .input1 {
+    width: 362.4922790527344px;
+    height: 50.724178314208984px55;
+    opacity: 1;
+    border-width: 1px;
+    border-radius: 9px;
+}
+
+.box-zayavka {
+    margin-bottom: 50px;
+}
+
+button {
+    width: 169.49298095703125px;
+    height: 42.06394958496094px;
+    opacity: 1;
+    top: 580.35px;
+    left: 655.06px;
+    border-radius: 9px;
+    color: white;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    background: linear-gradient(96.12deg, #D4145A -21.03%, #3D5BF5 103.56%);
+}
